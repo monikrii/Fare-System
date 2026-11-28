@@ -35,7 +35,6 @@ class Vehicle(ABC):
   def describe(self):
     pass
     
-# ===== Jeepney class (Developer A) =====
     
 class Tricycle(Vehicle):
     def __init__(self, plate_number, capacity, barangay):
@@ -59,5 +58,30 @@ class Tricycle(Vehicle):
 
     def describe(self):
         return f"Tricycle {self.get_plate_number()} | Barangay: {self.__barangay} | Seats: {self.get_capacity()}"
+
+class Jeepney(Vehicle):
+  def __init__(self, plate_number, capacity, route):
+      super().__init__(plate_number, capacity)
+      self.__route = route
+
+
+  def get_route(self):
+      return self.__route
+
+
+  def set_route(self, route):
+      self.__route = route
+
+
+  def compute_fare(self, distance_km):
+      if distance_km <= 4:
+          return 13.00
+      else:
+          return 13.00 + 1.80 * (distance_km - 4)
+
+
+  def describe(self):
+      return f"Jeepney {self.get_plate_number()} | Route: {self.__route} | Seats: {self.get_capacity()}"
+
     
 # ===== Test code (Part 6 only) =====
