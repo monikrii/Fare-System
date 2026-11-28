@@ -1,5 +1,5 @@
 # CS3 Pair Assessment: Fare System
-# Authors: Kateleen Cassandra Q. Calugay
+# Authors: Kateleen Cassandra Q. Calugay, Krisha Monique M. Inocente
 # Section: (9-Lithium)
 
 from abc import ABC, abstractmethod
